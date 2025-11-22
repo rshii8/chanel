@@ -1,0 +1,305 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7fc;
+  color: #333;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #2c3e50;
+  color: #fff;
+  width: 220px;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+
+.sidebar ul {
+  list-style-type: none;
+}
+
+.sidebar ul li {
+  margin-bottom: 15px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar ul li a:hover {
+  background-color: #34495e;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 240px;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+/* Dashboard container */
+.dashboard-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Overview section styles */
+.overview-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual card styles */
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  width: 270px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card-header {
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card-header i {
+  font-size: 2rem;
+}
+
+/* Sales card styling */
+.card-header.sales {
+  color: #4caf50;
+}
+
+/* Statistics and Traffic Source cards */
+.section-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.section-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.traffic-stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.traffic-stat h4 {
+  font-size: 1.1rem;
+  color: #2196f3;
+}
+
+.traffic-stat p {
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Tickets table styling */
+.ticket-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.ticket-table th, .ticket-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.ticket-table th {
+  background-color: #f4f7fc;
+  font-weight: bold;
+}
+
+.ticket-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.ticket-table td {
+  font-size: 1.1rem;
+}
+
+/* Value and Change styles inside the cards */
+.value {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.change {
+  font-size: 1rem;
+  color: #777;
+}
+
+.change.increased {
+  color: #4caf50;
+}
+
+.change.decreased {
+  color: #f44336;
+}
+
+.progress {
+  margin-bottom: 20px;
+}
+
+.skill {
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.progress-bar-wrap {
+  background: #f0f0f0;
+  height: 20px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #4CAF50;
+  width: 0;
+  transition: width 1.5s ease-in-out;
+}
+/* Bookings and Schedulings Table */
+.booking-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.booking-table th,
+.booking-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+.booking-table th {
+  background-color: #2c3e50;
+  color: #fff;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.booking-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.booking-table td {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Optional: Responsive table wrapper */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+/* Ratings & Feedback Styles */
+#ratings-feedback .rating-summary {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#ratings-feedback .stars {
+  font-size: 2rem;
+  color: #FFD700; /* Gold for stars */
+  letter-spacing: 2px;
+}
+
+#ratings-feedback .score {
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 5px;
+}
+
+.feedback-section,
+.achievements-section {
+  margin-top: 20px;
+}
+
+.feedback-section h4,
+.achievements-section h4 {
+  font-size: 1.2rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.feedback-list,
+.achievements-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  color: #333;
+}
+
+.feedback-list li,
+.achievements-list li {
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+.feedback-list span {
+  font-weight: bold;
+  color: #555;
+}
